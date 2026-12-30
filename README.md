@@ -1,8 +1,8 @@
 ## Hi I'm Piotr 👋
 
-Senior .NET Developer with 4+ years of commercial experience.
+Senior .NET Developer.
 Having completed a Master's degree in Applied Computer Science at AGH UST. 
-Currently pursuing a Master's degree in Applied Computer Science with a specialization in Enterprise Cybersecurity at IDEIS Kraków (formerly WSEI).
+Currently pursuing a Master's degree in Applied Computer Science with a specialization in Enterprise Cybersecurity at IDEIS Kraków.
 
 ### Technologies I use in projects:
 
